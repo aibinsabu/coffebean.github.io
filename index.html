@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Velvet Bean | Coffee & Cakes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --espresso: #2C1B18;
+            --cream: #F5F5DC;
+            --gold: #D4AF37;
+            --text: #4A3733;
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--cream);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(44, 27, 24, 0.7), rgba(44, 27, 24, 0.7)),
+                url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=2070') center/cover;
+            color: var(--cream);
+            padding: 20px;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 8vw, 5rem);
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: transparent;
+            color: var(--gold);
+            border: 2px solid var(--gold);
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: var(--transition);
+            margin-top: 2rem;
+        }
+
+        .cta-btn:hover {
+            background-color: var(--gold);
+            color: var(--espresso);
+            transform: translateY(-5px);
+        }
+
+
+        section {
+            padding: 100px 10%;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--espresso);
+            margin-bottom: 50px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .menu-category h3 {
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            color: var(--espresso);
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            transition: var(--transition);
+        }
+
+        .menu-item:hover {
+            color: var(--gold);
+        }
+
+        .price {
+            font-weight: 600;
+            color: var(--gold);
+        }
+
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            background: white;
+            padding: 60px;
+            border-radius: 2px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input,
+        textarea {
+            padding: 12px;
+            border: 1px solid #ddd;
+            font-family: inherit;
+            outline: none;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: var(--gold);
+        }
+
+        .submit-btn {
+            background: var(--espresso);
+            color: white;
+            border: none;
+            padding: 15px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .submit-btn:hover {
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="hero">
+        <h1>The Velvet Bean</h1>
+        <p>Artisanal Brews & Handcrafted Treats</p>
+        <a href="#menu" class="cta-btn">Explore Menu</a>
+    </header>
+
+    <section id="menu">
+        <h2 class="section-title">Our Favorites</h2>
+        <div class="menu-grid">
+            <div class="menu-category">
+                <h3>Coffee</h3>
+                <div class="menu-item"><span>Espresso</span> <span class="price">100rs</span></div>
+                <div class="menu-item"><span>Flat White</span> <span class="price">150rs</span></div>
+                <div class="menu-item"><span>Lavender Latte</span> <span class="price">200rs</span></div>
+            </div>
+            <div class="menu-category">
+                <h3>Cakes</h3>
+                <div class="menu-item"><span>Victoria Sponge</span> <span class="price">300rs</span></div>
+                <div class="menu-item"><span>Dark Chocolate Ganache</span> <span class="price">350rs</span></div>
+                <div class="menu-item"><span>Lemon Zest Loaf</span> <span class="price">400rs</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-container">
+            <div>
+                <h2 style="font-family: 'Playfair Display', serif; margin-bottom: 20px;">Our Craft</h2>
+                <p>Located in the heart of Thrissure The Velvet Bean is a sanctuary for those who appreciate the slow
+                    art of a perfect pour and the comfort of a warm, oven-fresh slice of cake.</p>
+                <p style="margin-top: 20px;"><strong>Address:</strong><br>POONKUNNAM ROAD, Thrissure</p>
+            </div>
+            <form>
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea rows="4" placeholder="Your Message"></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+</body>
+
+</html>
